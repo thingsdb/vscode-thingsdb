@@ -20,7 +20,6 @@ None
 
 Update syntax highlighting with `encrypt` and `decrypt` functions.
 
-
 ### 0.1.45
 
 Update syntax highlighting with `of_type` function.
