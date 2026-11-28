@@ -16,6 +16,10 @@ None
 
 ## Release Notes
 
+### 0.1.47
+
+Update syntax highlighting with `has_var`, `template`, `is_template` and `render` functions.
+
 ### 0.1.46
 
 Update syntax highlighting with `encrypt` and `decrypt` functions.
