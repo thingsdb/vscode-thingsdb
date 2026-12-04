@@ -18,6 +18,11 @@ None
 
 ### 0.1.47
 
+Update syntax highlighting with `history_enabled` function.
+
+
+### 0.1.47
+
 Update syntax highlighting with `has_var`, `template`, `is_template` and `render` functions.
 
 ### 0.1.46
