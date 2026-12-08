@@ -16,10 +16,13 @@ None
 
 ## Release Notes
 
-### 0.1.47
+### 0.1.49
+
+Update syntax highlighting with `pack` function.
+
+### 0.1.48
 
 Update syntax highlighting with `history_enabled` function.
-
 
 ### 0.1.47
 
